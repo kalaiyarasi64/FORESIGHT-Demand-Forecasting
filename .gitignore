@@ -1,9 +1,23 @@
-﻿__pycache__/
-.ipynb_checkpoints/
-*.pyc
-*.csv
-*.xlsx
+﻿# FORESIGHT Git Ignore
+
+# Dataset - keep local
+data/
+
+# Large trained model - keep local
 *.pkl
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
 .venv/
 venv/
 env/
+
+# OS files
+Thumbs.db
+.DS_Store
